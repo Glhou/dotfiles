@@ -5,9 +5,9 @@ vim.pack.add {
   'https://github.com/xheisenbugx/org.nvim',
 }
 
-local bhj_ics_link = os.getenv 'BHJ_ICS_LINK'
-
-if not bhj_ics_link then vim.notify('BHJ_ICS_LINK not set', vim.log.levels.WARN) end
+-- local bhj_ics_link = os.getenv 'BHJ_ICS_LINK'
+--
+-- if not bhj_ics_link then vim.notify('BHJ_ICS_LINK not set', vim.log.levels.WARN) end
 
 require('org').setup {
   org_directory = '~/org',
@@ -26,11 +26,11 @@ require('org').setup {
   extensions = {
     roam = true,
     quickadd = true,
-    ics = {
-      calendars = {
-        { name = 'Work', url = bhj_ics_link },
-      },
-    },
+    -- ics = {
+    --   calendars = {
+    --     { name = 'Work', url = bhj_ics_link },
+    --   },
+    -- },
   },
 }
 
