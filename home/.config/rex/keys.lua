@@ -4,7 +4,7 @@
 -- end
 -- rex.bind("cmd+9", "client.tab.goto", { index = -1 })
 --
-rex.bind("cmd+opt+h", "client.pane.left")
-rex.bind("cmd+opt+l", "client.pane.right")
-rex.bind("cmd+opt+k", "client.pane.up")
-rex.bind("cmd+opt+j", "client.pane.down")
+rex.bind("cmd+shift+h", "client.pane.left")
+rex.bind("cmd+shift+l", "client.pane.right")
+rex.bind("cmd+shift+k", "client.pane.up")
+rex.bind("cmd+shift+j", "client.pane.down")
