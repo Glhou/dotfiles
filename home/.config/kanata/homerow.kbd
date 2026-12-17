@@ -24,8 +24,8 @@
 
 
 (defvar
-  tap-time 170
-  hold-time 170
+  tap-time 240
+  hold-time 240
   concurrent-time 30
 )
 
