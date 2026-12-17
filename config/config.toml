@@ -36,6 +36,7 @@ pre-commit =  "latest"
 "npm:@biomejs/biome" = "latest"
 "npm:@tailwindcss/language-server" = "latest"
 "npm:prettier" = "latest"
+"npm:prettier-plugin-jinja-template" = "latest"
 opencode = "latest"
 
 [dotfiles]
